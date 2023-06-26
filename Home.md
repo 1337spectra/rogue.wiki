@@ -9,7 +9,7 @@ With its automated approach, Rogue provides a comprehensive overview of the targ
 > It is important to note that I have no experience with the Bash or Ruby programming languages prior to this project. I was learning as I went and thus the code is likely very ugly. I am sure there are plenty of ways something could have been written more efficiently, and I would love to hear those suggestions, but please be aware that I am aware of it's unsightliness.  
 <br>  
 
-## Roadmap for Addressing Limitations of Rogue.sh
+## Roadmap
 
 - [ ] Create 'Troubleshooting' page
 - [ ] Create 'Contributing' page
