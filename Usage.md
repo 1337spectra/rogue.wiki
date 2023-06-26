@@ -1,3 +1,28 @@
+## Dependencies
+
+The following tools and packages are required to run the script:
+- Kali Linux.
+- Bash shell 
+- Root privileges for the user running the script.
+- PostgreSQL and PostgreSQL client packages.
+- `fdupes` utility for finding and deleting duplicate files.
+- `msfdb` for initializing Metasploit database.
+- `Nmap` network exploration tool.
+- `git` for cloning the nmap-parse-output repository.
+- `wget` for downloading the `db_autopwn.rb` Metasploit plugin.
+- Metasploit Framework.
+- John the Ripper password cracking tool.
+
+## Features
+
+- Scans target machine for vulnerabilities using Nmap with vulners script.
+- Sets up Metasploit environment with Nmap scan results.
+- Executes db_autopwn module to exploit vulnerabilities on target machine.
+- Downloads sensitive files such as `/etc/passwd` and `/etc/shadow`.
+- Gathers & cracks credentials from downloaded files with John the Ripper.
+- Executes post-exploitation modules to gather info & escalate privileges.
+- Generates easy-to-read HTML report of Nmap scan.
+
 ## Step One
 
 The script begins by checking whether it is being run as root user, which is essential for some of the later operations. Next, it sets the main path for the project and creates directories for reports, modules, credentials, and files.
@@ -28,16 +53,6 @@ The `createCreds_()` function creates a password cracking module that uses the J
 <br>  
 ![Screenshot 5](https://github.com/1337spectra/rogue/blob/143ec64bc83bf27a3f93913f4c6678358a5cfaeb/images/5.jpg)
 
-## Features
-
-- Scans target machine for vulnerabilities using Nmap with vulners script.
-- Sets up Metasploit environment with Nmap scan results.
-- Executes db_autopwn module to exploit vulnerabilities on target machine.
-- Downloads sensitive files such as `/etc/passwd` and `/etc/shadow`.
-- Gathers & cracks credentials from downloaded files with John the Ripper.
-- Executes post-exploitation modules to gather info & escalate privileges.
-- Generates easy-to-read HTML report of Nmap scan.
-
 ## Limitations
 
 - **Educational Use Only**: This script is intended for educational purposes and should not be used to exploit systems without proper authorization.
@@ -48,6 +63,3 @@ The `createCreds_()` function creates a password cracking module that uses the J
 - **Hardcoded Paths**: The script utilizes hardcoded paths to main folders and files, which may cause issues if the directory structure is modified or if the script is run on a different machine.
 - **Assumption of User**: The script assumes that the user is running under the username 'kali'.
 - **Noisiness**: Rogue.sh generates significant noise during its execution, which may be detectable by network monitoring tools.
-
-## Examples
-Video playthrough can be seen here: [https://youtu.be/YNRqINIU3Is](https://youtu.be/YNRqINIU3Is)
