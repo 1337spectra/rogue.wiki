@@ -12,7 +12,7 @@ With its automated approach, Rogue provides a comprehensive overview of the targ
 ## Roadmap
 
 - [ ] Create 'Troubleshooting' page
-- [ ] Create 'Contributing' page
+- [X] Create 'Contributing' page
 - [ ] Optimize and refactor code, prioritizing efficiency.
 - [ ] Use environment variables or other dynamic methods to reference paths in the script.
 - [ ] Allow the user to specify the username they are running under.
